@@ -2,7 +2,7 @@
 
 # Clementina XXI
 
-### Aprender a usar el cluster y lo que hoy se puede hacer con Claude
+### Comentarios del PCI-146 y algunos tips para su uso
 
 Material de la charla de **Malek Camilo** y **Juan Manuel Fernández**
 [LICDIA](https://licdia.unlu.edu.ar) - Laboratorio de Investigación en Ciencia de Datos e Inteligencia Artificial, UNLu
