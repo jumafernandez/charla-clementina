@@ -344,13 +344,16 @@ Versión simplificada del script que completó las corridas de 4 y 8 GPUs (está
 #SBATCH --account=<proyecto>
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
-#SBATCH --nodes=2                # nodos
+#SBATCH --nodes=1                # nodos
 #SBATCH --ntasks-per-node=4      # procesos por nodo: uno por GPU
 #SBATCH --partition=gpunode      # grupo de nodos con GPU
 #SBATCH --gres=gpu:4             # placas por nodo: 4 placas, 8 tiles; se usa 1 tile por placa
 #SBATCH --cpus-per-task=8        # cores para cada proceso
 #SBATCH --mem-per-gpu=64G        # RAM por placa: 256 GB por nodo
 #SBATCH --time=14:00:00
+
+# Ruta del modelo bajado (se pasa sola al programa; un --model_path al lanzar le gana)
+MODELO=RUTA_DEL_MODELO
 
 module purge
 eval "$(micromamba shell hook --shell bash)"
@@ -372,7 +375,7 @@ export MASTER_PORT=$((20000 + SLURM_JOB_ID % 10000))   # reduce choques de puert
 
 # -np: procesos en total; -ppn: procesos por nodo
 mpirun -np $((SLURM_NNODES * SLURM_NTASKS_PER_NODE)) -ppn $SLURM_NTASKS_PER_NODE \
-    python experimento_peft_multi.py "$@"
+    python experimento_peft_multi.py --model_path "$MODELO" "$@"
 ```
 
 Con varios nodos hay que pedir las 4 placas de cada uno. La máscara se calcula en el primer nodo y se copia a los demás, así que tiene que valer para todos.
@@ -383,10 +386,10 @@ Esta versión simplificada completó 30 pasos con 4 GPUs en 1 nodo y no se prob�
 
 ```bash
 # Prueba corta: 30 pasos en 1 nodo
-sbatch --nodes=1 --time=00:30:00 --job-name=prueba-4g ejemplo_ddp.sh --method dora --lora_r 32 --max_steps 30
+sbatch --time=00:30:00 --job-name=prueba-4g ejemplo_ddp.sh --method dora --lora_r 32 --max_steps 30
 
 # 4 GPUs: 1 nodo
-sbatch --nodes=1 --job-name=dora-4g ejemplo_ddp.sh --method dora --lora_r 32 --seed 42
+sbatch --job-name=dora-4g ejemplo_ddp.sh --method dora --lora_r 32 --seed 42
 
 # 8 GPUs: 2 nodos, sin los nodos que dieron problemas
 sbatch --nodes=2 --exclude=cn034,cn049,cn053 --job-name=dora-8g \
