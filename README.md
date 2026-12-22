@@ -22,6 +22,7 @@ Material de la charla de **Malek Camilo** y **Juan Manuel Fernández**
 | [Diapositivas](https://docs.google.com/presentation/d/1W7kZcnDteTOHcmLK5tLqAjAcMc-VA3Yu3M2wWEr9PNw/edit?usp=sharing) | La presentación de la charla, en Google Slides. |
 | [`CHULETA.md`](CHULETA.md) | Clementina XXI paso a paso: de la VPN a revisar un trabajo terminado, con un apartado final sobre Claude. |
 | [`ejemplo/`](ejemplo/) | Un script de Python y su `sbatch`, listos para encolar. |
+| [`demo/`](demo/) | Guía práctica de Slurm en Clementina XXI: scripts para probar, DDP y consejos. |
 | Este README | El recorrido completo del ejemplo, comando por comando. |
 
 ## El ejemplo, paso a paso

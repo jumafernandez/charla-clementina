@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328" role="img" aria-label="Un nodo con GPU tiene 4 placas y 8 tiles" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect x="0" y="0" width="760" height="328" rx="10" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1f2328">Un nodo con GPU tiene 4 placas y 8 tiles</text>
+<rect x="24" y="48" width="712" height="216" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/>
+<text x="40" y="72" font-weight="600" fill="#1f2328">Nodo</text>
+<rect x="40" y="84" width="680" height="40" rx="8" fill="#f3f4f6" stroke="#8c959f" stroke-width="1.25"/>
+<text x="380" y="108" text-anchor="middle" fill="#1f2328">2 procesadores · 64 cores · 512 GB de RAM</text>
+<line x1="119" x2="119" y1="124" y2="148" stroke="#8c959f" stroke-width="1.25"/><rect x="40" y="148" width="158" height="100" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="56" y="184" width="59" height="48" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="123" y="184" width="59" height="48" rx="8" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<text x="119" y="172" text-anchor="middle" font-weight="600" fill="#1f2328">Placa 0</text>
+<text x="85" y="212" text-anchor="middle" fill="#1f2328">tile 0</text>
+<text x="152" y="212" text-anchor="middle" font-weight="600" fill="#1f2328">tile 1</text>
+<line x1="293" x2="293" y1="124" y2="148" stroke="#8c959f" stroke-width="1.25"/><rect x="214" y="148" width="158" height="100" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="230" y="184" width="59" height="48" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="297" y="184" width="59" height="48" rx="8" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<text x="293" y="172" text-anchor="middle" font-weight="600" fill="#1f2328">Placa 1</text>
+<text x="259" y="212" text-anchor="middle" fill="#1f2328">tile 2</text>
+<text x="326" y="212" text-anchor="middle" font-weight="600" fill="#1f2328">tile 3</text>
+<line x1="467" x2="467" y1="124" y2="148" stroke="#8c959f" stroke-width="1.25"/><rect x="388" y="148" width="158" height="100" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="404" y="184" width="59" height="48" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="471" y="184" width="59" height="48" rx="8" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<text x="467" y="172" text-anchor="middle" font-weight="600" fill="#1f2328">Placa 2</text>
+<text x="433" y="212" text-anchor="middle" fill="#1f2328">tile 4</text>
+<text x="500" y="212" text-anchor="middle" font-weight="600" fill="#1f2328">tile 5</text>
+<line x1="641" x2="641" y1="124" y2="148" stroke="#8c959f" stroke-width="1.25"/><rect x="562" y="148" width="158" height="100" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="578" y="184" width="59" height="48" rx="8" fill="none" stroke="#8c959f" stroke-width="1.25"/><rect x="645" y="184" width="59" height="48" rx="8" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<text x="641" y="172" text-anchor="middle" font-weight="600" fill="#1f2328">Placa 3</text>
+<text x="607" y="212" text-anchor="middle" fill="#1f2328">tile 6</text>
+<text x="674" y="212" text-anchor="middle" font-weight="600" fill="#1f2328">tile 7</text>
+<text x="24" y="288" font-size="12" fill="#59636e">En azul, los tiles que se usan con ZE_AFFINITY_MASK=1,3,5,7.</text>
+<text x="24" y="308" font-size="12" fill="#59636e">Cada tile tiene 64 GB de memoria propia. La placa k contiene los tiles 2k y 2k+1.</text>
+</svg>
