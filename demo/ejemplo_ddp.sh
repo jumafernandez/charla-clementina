@@ -1,12 +1,10 @@
 #!/bin/bash
 # Qué hace: DDP con mpirun, 4 procesos por nodo, uno por placa.
-# Probado con --nodes=1 en ayor: 30 pasos, COMPLETED.
-# Con 2 nodos, como está acá, el único intento se envió sin --model_path y terminó FAILED.
 #SBATCH --account=TU_CUENTA
 #SBATCH --partition=gpunode
 #SBATCH --output=logs/%x-%j.out
 #SBATCH --error=logs/%x-%j.err
-#SBATCH --nodes=2
+#SBATCH --nodes=1
 #SBATCH --ntasks-per-node=4
 #SBATCH --gres=gpu:4
 #SBATCH --cpus-per-task=8
